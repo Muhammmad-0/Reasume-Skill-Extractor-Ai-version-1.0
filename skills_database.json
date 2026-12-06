@@ -1,0 +1,1467 @@
+{
+ "technical_skills": {
+  "Python": [
+   "python"
+  ],
+  "Java": [
+   "java"
+  ],
+  "C++": [
+   "c++",
+   "cpp"
+  ],
+  "HTML": [
+   "html",
+   "html5"
+  ],
+  "CSS": [
+   "css",
+   "css3"
+  ],
+  "JavaScript": [
+   "javascript",
+   "js"
+  ],
+  "SQL": [
+   "sql",
+   "mysql",
+   "postgresql",
+   "sqlite"
+  ],
+  "Machine Learning": [
+   "machine learning"
+  ],
+  "Data Analysis": [
+   "data analysis",
+   "data analytics",
+   "analyzing data"
+  ],
+  "Networking": [
+   "networking",
+   "computer networking",
+   "computer networks",
+   "tcp/ip"
+  ],
+  "React": [
+   "react",
+   "reactjs",
+   "react.js"
+  ],
+  "Angular": [
+   "angular",
+   "angularjs"
+  ],
+  "Vue.js": [
+   "vue",
+   "vuejs",
+   "vue.js"
+  ],
+  "Node.js": [
+   "node.js",
+   "nodejs",
+   "node js"
+  ],
+  "TypeScript": [
+   "typescript"
+  ],
+  "PHP": [
+   "php"
+  ],
+  "C#": [
+   "c#",
+   "csharp",
+   "c sharp"
+  ],
+  ".NET": [
+   ".net",
+   "dotnet",
+   "asp.net"
+  ],
+  "Django": [
+   "django"
+  ],
+  "Laravel": [
+   "laravel"
+  ],
+  "Spring Boot": [
+   "spring boot",
+   "springboot"
+  ],
+  "R Programming": [
+   "r programming"
+  ],
+  "Bash Scripting": [
+   "bash",
+   "shell scripting"
+  ],
+  "Android Development": [
+   "android development",
+   "android app development",
+   "android studio"
+  ],
+  "iOS Development": [
+   "ios development",
+   "swiftui"
+  ],
+  "Flutter": [
+   "flutter"
+  ],
+  "React Native": [
+   "react native"
+  ],
+  "Git": [
+   "git",
+   "github",
+   "gitlab"
+  ],
+  "Docker": [
+   "docker",
+   "containerization"
+  ],
+  "AWS": [
+   "aws",
+   "amazon web services"
+  ],
+  "Azure": [
+   "azure",
+   "microsoft azure"
+  ],
+  "Google Cloud": [
+   "google cloud",
+   "gcp"
+  ],
+  "Cloud Computing": [
+   "cloud computing"
+  ],
+  "Linux": [
+   "linux",
+   "ubuntu",
+   "unix"
+  ],
+  "DevOps": [
+   "devops",
+   "ci/cd",
+   "jenkins"
+  ],
+  "MongoDB": [
+   "mongodb",
+   "mongo db"
+  ],
+  "Database Management": [
+   "database management",
+   "database design",
+   "database administration"
+  ],
+  "REST APIs": [
+   "rest api",
+   "rest apis",
+   "restful api",
+   "restful apis"
+  ],
+  "Cybersecurity": [
+   "cybersecurity",
+   "cyber security",
+   "information security",
+   "penetration testing",
+   "ethical hacking"
+  ],
+  "Deep Learning": [
+   "deep learning",
+   "neural networks"
+  ],
+  "Natural Language Processing": [
+   "natural language processing",
+   "nlp"
+  ],
+  "Computer Vision": [
+   "computer vision"
+  ],
+  "TensorFlow": [
+   "tensorflow"
+  ],
+  "PyTorch": [
+   "pytorch"
+  ],
+  "Data Visualization": [
+   "data visualization",
+   "data visualisation"
+  ],
+  "Power BI": [
+   "power bi",
+   "powerbi"
+  ],
+  "Statistics": [
+   "statistics",
+   "statistical analysis"
+  ],
+  "Software Testing": [
+   "software testing",
+   "unit testing",
+   "qa testing",
+   "test automation"
+  ],
+  "Agile": [
+   "agile",
+   "scrum",
+   "kanban"
+  ],
+  "UI/UX Design": [
+   "ui/ux",
+   "ui ux design",
+   "user interface design",
+   "ux design"
+  ],
+  "Web Development": [
+   "web development",
+   "web design",
+   "frontend development",
+   "backend development",
+   "full stack development",
+   "full-stack development"
+  ],
+  "Embedded Systems": [
+   "embedded systems",
+   "embedded programming",
+   "microcontrollers",
+   "arduino",
+   "raspberry pi"
+  ],
+  "Data Structures": [
+   "data structures",
+   "algorithms",
+   "data structures and algorithms"
+  ],
+  "Object-Oriented Programming": [
+   "object oriented programming",
+   "oop",
+   "object-oriented programming"
+  ],
+  "Technical Support": [
+   "technical support",
+   "it support",
+   "help desk"
+  ],
+  "System Administration": [
+   "system administration",
+   "sysadmin",
+   "windows server"
+  ],
+  "Game Development": [
+   "game development",
+   "unity",
+   "unreal engine"
+  ],
+  "Blockchain": [
+   "blockchain"
+  ],
+  "Microsoft Office": [
+   "microsoft office",
+   "ms office",
+   "microsoft word",
+   "powerpoint"
+  ],
+  "Excel": [
+   "microsoft excel",
+   "excel",
+   "ms excel",
+   "spreadsheets"
+  ],
+  "MATLAB": [
+   "matlab",
+   "simulink"
+  ],
+  "Accounting": [
+   "accounting",
+   "financial accounting",
+   "general ledger"
+  ],
+  "Bookkeeping": [
+   "bookkeeping",
+   "book keeping",
+   "maintaining accounts"
+  ],
+  "Financial Analysis": [
+   "financial analysis",
+   "financial modeling",
+   "financial modelling",
+   "financial reporting"
+  ],
+  "Budgeting": [
+   "budgeting",
+   "budget planning",
+   "cost control"
+  ],
+  "Auditing": [
+   "auditing",
+   "internal audit",
+   "internal auditing"
+  ],
+  "Taxation": [
+   "taxation",
+   "tax preparation",
+   "tax filing"
+  ],
+  "Payroll": [
+   "payroll",
+   "payroll processing"
+  ],
+  "QuickBooks": [
+   "quickbooks",
+   "quick books"
+  ],
+  "SAP": [
+   "sap",
+   "sap erp"
+  ],
+  "Project Management": [
+   "project management",
+   "project planning",
+   "pmp"
+  ],
+  "Business Analysis": [
+   "business analysis",
+   "requirements gathering",
+   "business analyst"
+  ],
+  "Marketing": [
+   "marketing",
+   "marketing campaigns",
+   "brand marketing"
+  ],
+  "Digital Marketing": [
+   "digital marketing",
+   "online marketing",
+   "social media marketing"
+  ],
+  "SEO": [
+   "seo",
+   "search engine optimization",
+   "search engine optimisation"
+  ],
+  "Content Writing": [
+   "content writing",
+   "copywriting",
+   "content creation"
+  ],
+  "Social Media Management": [
+   "social media management",
+   "social media"
+  ],
+  "Sales": [
+   "sales",
+   "selling",
+   "b2b sales",
+   "direct sales"
+  ],
+  "Customer Service": [
+   "customer service",
+   "customer support",
+   "customer care",
+   "client service"
+  ],
+  "Market Research": [
+   "market research",
+   "market analysis"
+  ],
+  "Public Relations": [
+   "public relations"
+  ],
+  "Human Resources": [
+   "human resources",
+   "hr management",
+   "recruitment",
+   "recruiting",
+   "talent acquisition"
+  ],
+  "Supply Chain": [
+   "supply chain",
+   "supply chain management",
+   "logistics",
+   "procurement"
+  ],
+  "Operations Management": [
+   "operations management",
+   "business operations"
+  ],
+  "Risk Management": [
+   "risk management",
+   "risk assessment"
+  ],
+  "CRM": [
+   "crm",
+   "customer relationship management",
+   "salesforce"
+  ],
+  "Business Development": [
+   "business development",
+   "lead generation"
+  ],
+  "Banking": [
+   "banking",
+   "retail banking"
+  ],
+  "Strategic Planning": [
+   "strategic planning",
+   "business strategy"
+  ],
+  "E-commerce": [
+   "e-commerce",
+   "ecommerce",
+   "online store"
+  ],
+  "Data Entry": [
+   "data entry"
+  ],
+  "Office Administration": [
+   "office administration",
+   "administrative support",
+   "office management"
+  ],
+  "Report Writing": [
+   "report writing",
+   "technical writing"
+  ],
+  "Cash Handling": [
+   "cash handling",
+   "handling cash",
+   "cash register",
+   "cash management"
+  ],
+  "Point of Sale": [
+   "point of sale",
+   "pos system",
+   "pos systems"
+  ],
+  "Inventory Management": [
+   "inventory management",
+   "stock management",
+   "stock control",
+   "inventory control",
+   "stocktaking",
+   "stock taking"
+  ],
+  "Billing": [
+   "billing",
+   "invoicing",
+   "bill preparation"
+  ],
+  "Merchandising": [
+   "merchandising",
+   "visual merchandising",
+   "product display"
+  ],
+  "Retail Sales": [
+   "retail sales",
+   "retail experience"
+  ],
+  "Shop Management": [
+   "shop management",
+   "store management",
+   "shop keeping",
+   "shopkeeping",
+   "running a shop",
+   "shop keeper",
+   "shopkeeper",
+   "store keeper"
+  ],
+  "Order Taking": [
+   "order taking",
+   "taking orders"
+  ],
+  "Packaging": [
+   "packaging",
+   "packing orders"
+  ],
+  "Pricing": [
+   "pricing",
+   "price tagging"
+  ],
+  "Barcode Scanning": [
+   "barcode scanning",
+   "barcode scanner"
+  ],
+  "Cashiering": [
+   "cashiering",
+   "cashier duties"
+  ],
+  "Food Preparation": [
+   "food preparation",
+   "food handling",
+   "cooking skills",
+   "culinary skills",
+   "kitchen management"
+  ],
+  "Food Safety": [
+   "food safety",
+   "haccp"
+  ],
+  "Barista Skills": [
+   "barista",
+   "coffee making"
+  ],
+  "Baking": [
+   "baking",
+   "pastry making"
+  ],
+  "Delivery Management": [
+   "delivery management",
+   "order delivery"
+  ],
+  "Hospitality": [
+   "hospitality",
+   "guest services",
+   "front desk",
+   "reception"
+  ],
+  "Housekeeping": [
+   "housekeeping"
+  ],
+  "Tailoring": [
+   "tailoring",
+   "sewing",
+   "stitching"
+  ],
+  "Hairdressing": [
+   "hairdressing",
+   "hair styling",
+   "barbering"
+  ],
+  "Event Planning": [
+   "event planning",
+   "event management"
+  ],
+  "Warehouse Management": [
+   "warehouse management",
+   "warehousing",
+   "forklift operation",
+   "forklift"
+  ],
+  "Patient Care": [
+   "patient care",
+   "caring for patients",
+   "patient handling"
+  ],
+  "Nursing": [
+   "nursing",
+   "nursing care"
+  ],
+  "Medical Diagnosis": [
+   "medical diagnosis",
+   "clinical diagnosis",
+   "diagnosis"
+  ],
+  "Patient Assessment": [
+   "patient assessment",
+   "patient examination",
+   "history taking"
+  ],
+  "Vital Signs Monitoring": [
+   "vital signs",
+   "vital signs monitoring",
+   "monitoring vitals"
+  ],
+  "Medical Records": [
+   "medical records",
+   "patient records",
+   "medical documentation",
+   "electronic health records",
+   "ehr"
+  ],
+  "Medical Coding": [
+   "medical coding",
+   "icd-10",
+   "icd 10",
+   "medical billing"
+  ],
+  "First Aid": [
+   "first aid",
+   "basic life support",
+   "bls",
+   "cpr"
+  ],
+  "Advanced Cardiac Life Support": [
+   "acls",
+   "advanced cardiac life support"
+  ],
+  "Phlebotomy": [
+   "phlebotomy",
+   "blood collection",
+   "venipuncture"
+  ],
+  "IV Therapy": [
+   "iv therapy",
+   "intravenous therapy",
+   "iv insertion",
+   "iv cannulation"
+  ],
+  "Wound Care": [
+   "wound care",
+   "wound dressing"
+  ],
+  "Medication Administration": [
+   "medication administration",
+   "administering medication",
+   "administering medications",
+   "drug administration"
+  ],
+  "Injections": [
+   "injections",
+   "administering injections"
+  ],
+  "Pharmacology": [
+   "pharmacology",
+   "drug interactions"
+  ],
+  "Pharmacy Dispensing": [
+   "dispensing medication",
+   "dispensing medicines",
+   "prescription dispensing",
+   "pharmacy"
+  ],
+  "Infection Control": [
+   "infection control",
+   "infection prevention",
+   "sterilization",
+   "sterilisation"
+  ],
+  "Surgery": [
+   "surgery",
+   "surgical procedures",
+   "assisting in surgery"
+  ],
+  "Emergency Care": [
+   "emergency care",
+   "emergency medicine",
+   "triage",
+   "trauma care"
+  ],
+  "Anesthesia": [
+   "anesthesia",
+   "anaesthesia"
+  ],
+  "Radiology": [
+   "radiology",
+   "x-ray",
+   "x ray",
+   "mri",
+   "ct scan",
+   "ultrasound"
+  ],
+  "Laboratory Testing": [
+   "laboratory testing",
+   "lab testing",
+   "laboratory skills",
+   "lab analysis",
+   "clinical laboratory"
+  ],
+  "Pathology": [
+   "pathology",
+   "histopathology"
+  ],
+  "Cardiology": [
+   "cardiology",
+   "ecg",
+   "electrocardiogram"
+  ],
+  "Pediatrics": [
+   "pediatrics",
+   "paediatrics"
+  ],
+  "Obstetrics and Gynecology": [
+   "obstetrics",
+   "gynecology",
+   "gynaecology",
+   "midwifery",
+   "antenatal care"
+  ],
+  "Dentistry": [
+   "dentistry",
+   "dental care",
+   "dental practice",
+   "dentist"
+  ],
+  "Dental Procedures": [
+   "dental procedures",
+   "dental cleaning",
+   "teeth cleaning",
+   "scaling and polishing",
+   "tooth extraction",
+   "root canal",
+   "root canal treatment",
+   "dental fillings",
+   "fillings"
+  ],
+  "Orthodontics": [
+   "orthodontics",
+   "braces",
+   "dental braces"
+  ],
+  "Dental Radiography": [
+   "dental radiography",
+   "dental x-rays",
+   "dental x rays"
+  ],
+  "Oral Hygiene": [
+   "oral hygiene"
+  ],
+  "Physiotherapy": [
+   "physiotherapy",
+   "physical therapy",
+   "rehabilitation"
+  ],
+  "Mental Health Care": [
+   "mental health care",
+   "counseling",
+   "counselling",
+   "psychotherapy"
+  ],
+  "Public Health": [
+   "public health",
+   "community health",
+   "health education",
+   "epidemiology"
+  ],
+  "Clinical Research": [
+   "clinical research",
+   "clinical trials",
+   "medical research"
+  ],
+  "Medical Terminology": [
+   "medical terminology"
+  ],
+  "Patient Education": [
+   "patient education",
+   "patient counseling"
+  ],
+  "Geriatric Care": [
+   "geriatric care",
+   "elderly care",
+   "elder care"
+  ],
+  "Nutrition": [
+   "nutrition",
+   "dietetics",
+   "diet planning"
+  ],
+  "Telemedicine": [
+   "telemedicine",
+   "telehealth"
+  ],
+  "Medical Equipment": [
+   "medical equipment",
+   "medical devices",
+   "operating medical equipment"
+  ],
+  "AutoCAD": [
+   "autocad",
+   "auto cad"
+  ],
+  "Structural Analysis": [
+   "structural analysis",
+   "structural design",
+   "structural engineering"
+  ],
+  "Surveying": [
+   "surveying",
+   "land surveying",
+   "total station",
+   "topographic survey"
+  ],
+  "Construction Management": [
+   "construction management",
+   "site management",
+   "construction supervision",
+   "site supervision"
+  ],
+  "Cost Estimation": [
+   "cost estimation",
+   "estimating",
+   "quantity surveying",
+   "bill of quantities",
+   "boq"
+  ],
+  "Concrete Design": [
+   "concrete design",
+   "reinforced concrete",
+   "rcc design",
+   "concrete technology"
+  ],
+  "Geotechnical Engineering": [
+   "geotechnical engineering",
+   "soil mechanics",
+   "foundation design",
+   "soil testing"
+  ],
+  "Hydrology": [
+   "hydrology",
+   "water resources",
+   "water supply design"
+  ],
+  "Highway Engineering": [
+   "highway engineering",
+   "road design",
+   "road construction",
+   "pavement design"
+  ],
+  "Transportation Engineering": [
+   "transportation engineering",
+   "traffic engineering"
+  ],
+  "Building Codes": [
+   "building codes",
+   "code compliance",
+   "structural codes"
+  ],
+  "Revit": [
+   "revit"
+  ],
+  "STAAD Pro": [
+   "staad pro",
+   "staad.pro",
+   "staad"
+  ],
+  "ETABS": [
+   "etabs"
+  ],
+  "SAP2000": [
+   "sap2000"
+  ],
+  "Civil 3D": [
+   "civil 3d",
+   "civil3d"
+  ],
+  "Primavera": [
+   "primavera",
+   "primavera p6"
+  ],
+  "MS Project": [
+   "ms project",
+   "microsoft project"
+  ],
+  "GIS": [
+   "gis",
+   "geographic information systems",
+   "arcgis",
+   "qgis"
+  ],
+  "BIM": [
+   "bim",
+   "building information modeling",
+   "building information modelling"
+  ],
+  "Site Inspection": [
+   "site inspection",
+   "quality inspection",
+   "quality control inspection"
+  ],
+  "Material Testing": [
+   "material testing",
+   "concrete testing",
+   "materials testing"
+  ],
+  "Environmental Engineering": [
+   "environmental engineering",
+   "wastewater treatment",
+   "environmental impact assessment"
+  ],
+  "Contract Management": [
+   "contract management",
+   "contract administration",
+   "tendering"
+  ],
+  "Project Scheduling": [
+   "project scheduling",
+   "construction scheduling"
+  ],
+  "Masonry": [
+   "masonry",
+   "bricklaying"
+  ],
+  "Plumbing": [
+   "plumbing",
+   "pipe fitting"
+  ],
+  "Electrical Wiring": [
+   "electrical wiring",
+   "house wiring",
+   "electrical installation"
+  ],
+  "Carpentry": [
+   "carpentry",
+   "woodworking"
+  ],
+  "HVAC": [
+   "hvac",
+   "air conditioning",
+   "refrigeration"
+  ],
+  "Health and Safety": [
+   "health and safety",
+   "occupational health and safety",
+   "workplace safety",
+   "osha",
+   "hse",
+   "safety procedures",
+   "safety compliance"
+  ],
+  "SolidWorks": [
+   "solidworks",
+   "solid works"
+  ],
+  "CATIA": [
+   "catia"
+  ],
+  "ANSYS": [
+   "ansys"
+  ],
+  "CAD Design": [
+   "cad",
+   "cad design",
+   "computer aided design",
+   "3d modeling",
+   "3d modelling"
+  ],
+  "CAM": [
+   "cam",
+   "computer aided manufacturing"
+  ],
+  "CNC Machining": [
+   "cnc machining",
+   "cnc programming",
+   "cnc operation",
+   "cnc machines",
+   "cnc"
+  ],
+  "Thermodynamics": [
+   "thermodynamics",
+   "heat transfer"
+  ],
+  "Fluid Mechanics": [
+   "fluid mechanics",
+   "fluid dynamics"
+  ],
+  "Finite Element Analysis": [
+   "finite element analysis",
+   "fea"
+  ],
+  "Computational Fluid Dynamics": [
+   "computational fluid dynamics",
+   "cfd"
+  ],
+  "Mechanical Design": [
+   "mechanical design",
+   "machine design",
+   "product design",
+   "mechanical engineering"
+  ],
+  "Manufacturing": [
+   "manufacturing",
+   "production planning",
+   "manufacturing processes",
+   "production management"
+  ],
+  "Welding": [
+   "welding",
+   "arc welding",
+   "mig welding",
+   "tig welding"
+  ],
+  "Machining": [
+   "machining",
+   "lathe machine",
+   "milling",
+   "lathe operation",
+   "milling machine"
+  ],
+  "Quality Control": [
+   "quality control",
+   "quality assurance",
+   "quality management",
+   "iso 9001",
+   "six sigma"
+  ],
+  "Lean Manufacturing": [
+   "lean manufacturing",
+   "lean six sigma",
+   "5s",
+   "kaizen"
+  ],
+  "Maintenance": [
+   "maintenance",
+   "preventive maintenance",
+   "equipment maintenance",
+   "machine maintenance",
+   "troubleshooting equipment"
+  ],
+  "Vehicle Maintenance": [
+   "vehicle maintenance",
+   "automotive repair",
+   "car repair",
+   "engine repair",
+   "automobile maintenance"
+  ],
+  "Hydraulic Systems": [
+   "hydraulic systems",
+   "hydraulics",
+   "pneumatic systems",
+   "pneumatics"
+  ],
+  "Robotics": [
+   "robotics",
+   "robot programming"
+  ],
+  "PLC Programming": [
+   "plc programming",
+   "plc",
+   "scada",
+   "industrial automation"
+  ],
+  "Circuit Design": [
+   "circuit design",
+   "pcb design",
+   "electronics design",
+   "analog circuits",
+   "digital circuits"
+  ],
+  "Power Systems": [
+   "power systems",
+   "power distribution",
+   "electrical power systems",
+   "transformers"
+  ],
+  "Electrical Maintenance": [
+   "electrical maintenance",
+   "electrical troubleshooting"
+  ],
+  "Instrumentation": [
+   "instrumentation",
+   "control systems"
+  ],
+  "3D Printing": [
+   "3d printing",
+   "additive manufacturing"
+  ],
+  "Technical Drawing": [
+   "drafting",
+   "technical drawing",
+   "engineering drawing",
+   "blueprint reading",
+   "reading blueprints",
+   "gd&t"
+  ],
+  "Product Development": [
+   "product development",
+   "prototyping",
+   "rapid prototyping"
+  ],
+  "Teaching": [
+   "teaching",
+   "classroom management",
+   "lesson planning",
+   "curriculum development",
+   "tutoring"
+  ],
+  "Graphic Design": [
+   "graphic design",
+   "logo design",
+   "adobe illustrator"
+  ],
+  "Video Editing": [
+   "video editing",
+   "video production"
+  ],
+  "Photography": [
+   "photography"
+  ],
+  "Legal Research": [
+   "legal research",
+   "legal drafting",
+   "contract drafting",
+   "legal writing"
+  ],
+  "Translation": [
+   "translation",
+   "interpreting"
+  ],
+  "Agriculture": [
+   "agriculture",
+   "farming",
+   "crop production",
+   "irrigation"
+  ],
+  "Driving": [
+   "driving",
+   "commercial driving",
+   "heavy vehicle driving"
+  ],
+  "Academic Research": [
+   "academic research",
+   "research methodology"
+  ]
+ },
+ "soft_skills": {
+  "Communication": [
+   "communication",
+   "communication skills",
+   "communicating"
+  ],
+  "Teamwork": [
+   "teamwork",
+   "team work",
+   "team player",
+   "collaboration"
+  ],
+  "Leadership": [
+   "leadership",
+   "team leader",
+   "led a team"
+  ],
+  "Problem Solving": [
+   "problem solving",
+   "problem-solving",
+   "solving problems"
+  ],
+  "Time Management": [
+   "time management",
+   "managing time",
+   "managed time"
+  ],
+  "Critical Thinking": [
+   "critical thinking",
+   "analytical thinking"
+  ],
+  "Adaptability": [
+   "adaptability",
+   "adaptable",
+   "flexibility"
+  ],
+  "Negotiation": [
+   "negotiation",
+   "negotiating"
+  ],
+  "Creativity": [
+   "creativity",
+   "creative thinking"
+  ],
+  "Decision Making": [
+   "decision making",
+   "decision-making"
+  ],
+  "Public Speaking": [
+   "public speaking"
+  ],
+  "Conflict Resolution": [
+   "conflict resolution"
+  ],
+  "Empathy": [
+   "empathy",
+   "compassion"
+  ],
+  "Work Ethic": [
+   "work ethic",
+   "hard working",
+   "hardworking"
+  ],
+  "Attention to Detail": [
+   "attention to detail",
+   "detail oriented",
+   "detail-oriented"
+  ],
+  "Organizational Skills": [
+   "organizational skills",
+   "organisational skills",
+   "organization skills"
+  ],
+  "Multitasking": [
+   "multitasking",
+   "multi-tasking"
+  ],
+  "Stress Management": [
+   "stress management",
+   "working under pressure",
+   "handling pressure"
+  ],
+  "Interpersonal Skills": [
+   "interpersonal skills",
+   "interpersonal communication"
+  ],
+  "Presentation Skills": [
+   "presentation skills"
+  ],
+  "Active Listening": [
+   "active listening",
+   "listening skills"
+  ],
+  "Honesty": [
+   "honesty",
+   "integrity"
+  ],
+  "Reliability": [
+   "reliability",
+   "dependable",
+   "punctuality"
+  ],
+  "Willingness to Learn": [
+   "willingness to learn",
+   "quick learner",
+   "fast learner",
+   "eager to learn"
+  ],
+  "Planning Skills": [
+   "planning skills",
+   "planning and organizing"
+  ],
+  "Persuasion": [
+   "persuasion",
+   "persuasive skills"
+  ],
+  "Positive Attitude": [
+   "positive attitude"
+  ],
+  "Courtesy": [
+   "courtesy",
+   "politeness"
+  ]
+ },
+ "domains": {
+  "Software & IT": [
+   "Python",
+   "Java",
+   "C++",
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "SQL",
+   "Machine Learning",
+   "Data Analysis",
+   "Networking",
+   "React",
+   "Angular",
+   "Vue.js",
+   "Node.js",
+   "TypeScript",
+   "PHP",
+   "C#",
+   ".NET",
+   "Django",
+   "Laravel",
+   "Spring Boot",
+   "R Programming",
+   "Bash Scripting",
+   "Android Development",
+   "iOS Development",
+   "Flutter",
+   "React Native",
+   "Git",
+   "Docker",
+   "AWS",
+   "Azure",
+   "Google Cloud",
+   "Cloud Computing",
+   "Linux",
+   "DevOps",
+   "MongoDB",
+   "Database Management",
+   "REST APIs",
+   "Cybersecurity",
+   "Deep Learning",
+   "Natural Language Processing",
+   "Computer Vision",
+   "TensorFlow",
+   "PyTorch",
+   "Data Visualization",
+   "Power BI",
+   "Statistics",
+   "Software Testing",
+   "Agile",
+   "UI/UX Design",
+   "Web Development",
+   "Embedded Systems",
+   "Data Structures",
+   "Object-Oriented Programming",
+   "Technical Support",
+   "System Administration",
+   "Game Development",
+   "Blockchain",
+   "Microsoft Office",
+   "Excel",
+   "MATLAB"
+  ],
+  "Business & Finance": [
+   "Accounting",
+   "Bookkeeping",
+   "Financial Analysis",
+   "Budgeting",
+   "Auditing",
+   "Taxation",
+   "Payroll",
+   "QuickBooks",
+   "SAP",
+   "Project Management",
+   "Business Analysis",
+   "Marketing",
+   "Digital Marketing",
+   "SEO",
+   "Content Writing",
+   "Social Media Management",
+   "Sales",
+   "Customer Service",
+   "Market Research",
+   "Public Relations",
+   "Human Resources",
+   "Supply Chain",
+   "Operations Management",
+   "Risk Management",
+   "CRM",
+   "Business Development",
+   "Banking",
+   "Strategic Planning",
+   "E-commerce",
+   "Data Entry",
+   "Office Administration",
+   "Report Writing"
+  ],
+  "Shop, Retail & Hospitality": [
+   "Cash Handling",
+   "Point of Sale",
+   "Inventory Management",
+   "Billing",
+   "Merchandising",
+   "Retail Sales",
+   "Shop Management",
+   "Order Taking",
+   "Packaging",
+   "Pricing",
+   "Barcode Scanning",
+   "Cashiering",
+   "Food Preparation",
+   "Food Safety",
+   "Barista Skills",
+   "Baking",
+   "Delivery Management",
+   "Hospitality",
+   "Housekeeping",
+   "Tailoring",
+   "Hairdressing",
+   "Event Planning",
+   "Warehouse Management"
+  ],
+  "Medical & Healthcare": [
+   "Patient Care",
+   "Nursing",
+   "Medical Diagnosis",
+   "Patient Assessment",
+   "Vital Signs Monitoring",
+   "Medical Records",
+   "Medical Coding",
+   "First Aid",
+   "Advanced Cardiac Life Support",
+   "Phlebotomy",
+   "IV Therapy",
+   "Wound Care",
+   "Medication Administration",
+   "Injections",
+   "Pharmacology",
+   "Pharmacy Dispensing",
+   "Infection Control",
+   "Surgery",
+   "Emergency Care",
+   "Anesthesia",
+   "Radiology",
+   "Laboratory Testing",
+   "Pathology",
+   "Cardiology",
+   "Pediatrics",
+   "Obstetrics and Gynecology",
+   "Dentistry",
+   "Dental Procedures",
+   "Orthodontics",
+   "Dental Radiography",
+   "Oral Hygiene",
+   "Physiotherapy",
+   "Mental Health Care",
+   "Public Health",
+   "Clinical Research",
+   "Medical Terminology",
+   "Patient Education",
+   "Geriatric Care",
+   "Nutrition",
+   "Telemedicine",
+   "Medical Equipment"
+  ],
+  "Civil & Construction": [
+   "AutoCAD",
+   "Structural Analysis",
+   "Surveying",
+   "Construction Management",
+   "Cost Estimation",
+   "Concrete Design",
+   "Geotechnical Engineering",
+   "Hydrology",
+   "Highway Engineering",
+   "Transportation Engineering",
+   "Building Codes",
+   "Revit",
+   "STAAD Pro",
+   "ETABS",
+   "SAP2000",
+   "Civil 3D",
+   "Primavera",
+   "MS Project",
+   "GIS",
+   "BIM",
+   "Site Inspection",
+   "Material Testing",
+   "Environmental Engineering",
+   "Contract Management",
+   "Project Scheduling",
+   "Masonry",
+   "Plumbing",
+   "Electrical Wiring",
+   "Carpentry",
+   "HVAC",
+   "Health and Safety"
+  ],
+  "Mechanical & Electrical": [
+   "SolidWorks",
+   "CATIA",
+   "ANSYS",
+   "CAD Design",
+   "CAM",
+   "CNC Machining",
+   "Thermodynamics",
+   "Fluid Mechanics",
+   "Finite Element Analysis",
+   "Computational Fluid Dynamics",
+   "Mechanical Design",
+   "Manufacturing",
+   "Welding",
+   "Machining",
+   "Quality Control",
+   "Lean Manufacturing",
+   "Maintenance",
+   "Vehicle Maintenance",
+   "Hydraulic Systems",
+   "Robotics",
+   "PLC Programming",
+   "Circuit Design",
+   "Power Systems",
+   "Electrical Maintenance",
+   "Instrumentation",
+   "3D Printing",
+   "Technical Drawing",
+   "Product Development"
+  ],
+  "Education, Creative & Other": [
+   "Teaching",
+   "Graphic Design",
+   "Video Editing",
+   "Photography",
+   "Legal Research",
+   "Translation",
+   "Agriculture",
+   "Driving",
+   "Academic Research"
+  ]
+ }
+}
